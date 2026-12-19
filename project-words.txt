@@ -33,3 +33,13 @@ tflint
 versioniert
 werkstatt
 zeiten
+Astra
+Planfreigabe
+Qwen
+Styleguide
+Testcommit
+abgleich
+committen
+mergt
+modelle
+qwen
